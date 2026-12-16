@@ -9,6 +9,17 @@ Focused on **Artificial Intelligence**, **Machine Learning**, **Deep Learning**,
 - **Deep Learning & Computer Vision:** PyTorch, CNNs, YOLOv8 object detection, DeepSORT tracking, OpenCV, and explainability (Grad-CAM)
 - **Natural Language Processing:** Text classification, NER, topic modeling, extractive QA (DistilBERT), summarization (T5), and semantic matching
 
+## Selected Certifications & Training
+| Certification | Issuer | Verification Link |
+| :--- | :--- | :--- |
+| [Artificial Intelligence Diploma – 170 Training Hours](https://certification.instanteg.com/certificates/check/4df6f848-15ee-4476-bf8c-dace23b505d3) | Instant Software Solutions | [Verify](https://certification.instanteg.com/certificates/check/4df6f848-15ee-4476-bf8c-dace23b505d3) |
+| [Cisco AI Technical Practitioner (AITECH)](https://www.credly.com/badges/95ad2360-121d-4bf7-8371-c19e474f924e) | Cisco (Training Badge) | [Verify](https://www.credly.com/badges/95ad2360-121d-4bf7-8371-c19e474f924e) |
+| [AWS Academy Graduate – Cloud Architecting (60 Hours)](https://www.credly.com/badges/992bc6ce-7fbc-42fb-8448-b9a476be321d) | AWS Academy (Training Badge) | [Verify](https://www.credly.com/badges/992bc6ce-7fbc-42fb-8448-b9a476be321d) |
+| [Introduction to Data Engineering](https://www.coursera.org/account/accomplishments/verify/QQKWMM65P94O) | IBM (via Coursera) | [Verify](https://www.coursera.org/account/accomplishments/verify/QQKWMM65P94O) |
+| [One-Month Artificial Intelligence Training Program](https://certification.instanteg.com/certificates/check/7425a3f0-2a1a-410b-a89d-2ca47cf1e798) | Instant Software Solutions | [Verify](https://certification.instanteg.com/certificates/check/7425a3f0-2a1a-410b-a89d-2ca47cf1e798) |
+
+[View all certifications on LinkedIn](https://www.linkedin.com/in/eslammohammedd/details/certifications/)
+
 ## Selected Projects
 | Project | Focus | Highlights |
 | :--- | :--- | :--- |
