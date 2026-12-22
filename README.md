@@ -1,5 +1,7 @@
 # Eslam Mohammed Abdullah
 
+## About Me
+
 Artificial Intelligence student at the Faculty of Computers and Artificial Intelligence, Cairo University (**GPA: 3.75 / 4.0**, Expected Graduation: 2027).
 
 Focused on **Artificial Intelligence**, **Machine Learning**, **Deep Learning**, **Computer Vision**, **Natural Language Processing**, and **Data Science** — building reproducible Python pipelines, verified evaluations, and interactive web demos.
@@ -8,14 +10,14 @@ Focused on **Artificial Intelligence**, **Machine Learning**, **Deep Learning**,
 - **LinkedIn:** [linkedin.com/in/eslammohammedd](https://www.linkedin.com/in/eslammohammedd/)
 - **Email:** eng.eslammohammedd@gmail.com
 
-## Selected Projects & Live Demos
+## Featured Projects & Live Demos
 
 | Project | Focus | Verified Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| [autonomous-perception-dashboard](https://github.com/Eslammohammedd/autonomous-perception-dashboard) | Computer Vision | Fine-tuned YOLOv8n on KITTI 2D (4 classes, scene-clustered 70/15/15 split): **0.7845 mAP50 (+148.6%)**, **0.5213 mAP50-95**, **0.7733 F1**, **104.47 FPS** on NVIDIA L4; full DeepSORT pipeline benchmarked at **72.02 FPS** | [Code](https://github.com/Eslammohammedd/autonomous-perception-dashboard) · [Case Study](https://eslammohammedd.github.io/portfolio/projects/autonomous-perception.html) |
-| [Medical-Image-Diagnosis-System](https://github.com/Eslammohammedd/Medical-Image-Diagnosis-System) | Computer Vision | Research chest X-ray prototype (Normal vs. Pneumonia on PneumoniaMNIST) using DenseNet121, MD5 deduplication, validation-only threshold (`0.4795`), Grad-CAM & Docker: **0.9899 AUROC**, **93.43% Acc**, **99.49% Recall** (`20/20` pytest) | [Code](https://github.com/Eslammohammedd/Medical-Image-Diagnosis-System) · [Case Study](https://eslammohammedd.github.io/portfolio/projects/medical-image-diagnosis.html) |
-| [Elevvo-NLP-Internship](https://github.com/Eslammohammedd/Elevvo-NLP-Internship) | NLP | 8 modular NLP tasks (AG News `88.1%` F1, IMDb `85.3%` Acc, DistilBERT SQuAD `74.2%` F1, T5 `0.317` ROUGE-1, SentenceTransformers semantic matching) verified with automated CI | [Live Demo](https://elevvo-nlp-internship-b7vqsw7retnj44xtyziqmp.streamlit.app/) · [Code](https://github.com/Eslammohammedd/Elevvo-NLP-Internship) |
-| [Codveda-Technologies-Data-Science-Intern](https://github.com/Eslammohammedd/Codveda-Technologies-Data-Science-Intern) | Data Science | 9 tasks refactored into training-fit Scikit-learn Pipelines (`R²=0.8921` regression, `96.67%` Iris SVM, SARIMAX `RMSE 75.63`, 5-fold CV NLP `64.25%` Macro-F1, TF MNIST `97.51%`) | [Live Demo](https://codveda-technologies-data-science-intern-bk3vgecogbuyxwkaqbmam.streamlit.app/) · [Code](https://github.com/Eslammohammedd/Codveda-Technologies-Data-Science-Intern) |
+| [autonomous-perception-dashboard](https://github.com/Eslammohammedd/autonomous-perception-dashboard) | Computer Vision | Fine-tuned YOLOv8n on KITTI 2D (4 classes, 952 held-out test images): **0.7845 mAP50 (+148.6%)**, **0.5213 mAP50-95**, **0.7733 F1**, **104.47 FPS** model-only on NVIDIA L4 (baseline COCO + DeepSORT full pipeline: **72.02 FPS**) | [Code](https://github.com/Eslammohammedd/autonomous-perception-dashboard) · [Case Study](https://eslammohammedd.github.io/portfolio/projects/autonomous-perception.html) |
+| [Medical-Image-Diagnosis-System](https://github.com/Eslammohammedd/Medical-Image-Diagnosis-System) | Computer Vision | Research chest X-ray prototype (Normal vs. Pneumonia on PneumoniaMNIST) using DenseNet121, validation-selected threshold (`0.4795`), Grad-CAM & Docker: **0.9899 AUROC**, **93.43% Acc**, **99.49% Recall** (`20/20` pytest) | [Code](https://github.com/Eslammohammedd/Medical-Image-Diagnosis-System) · [Case Study](https://eslammohammedd.github.io/portfolio/projects/medical-image-diagnosis.html) |
+| [Elevvo-NLP-Internship](https://github.com/Eslammohammedd/Elevvo-NLP-Internship) | NLP | 8 modular NLP tasks (AG News `88.10%` Acc, IMDb `85.30%` Acc, DistilBERT SQuAD `74.21%` F1, T5 `0.3168` ROUGE-1, semantic resume matching) verified with automated CI | [Live Demo](https://elevvo-nlp-internship-b7vqsw7retnj44xtyziqmp.streamlit.app/) · [Code](https://github.com/Eslammohammedd/Elevvo-NLP-Internship) |
+| [Codveda-Technologies-Data-Science-Intern](https://github.com/Eslammohammedd/Codveda-Technologies-Data-Science-Intern) | Data Science | 9 tasks refactored into leakage-free Scikit-learn Pipelines (`R²=0.8921` housing regression, `96.67%` Iris SVM, SARIMAX `RMSE 75.63`, held-out NLP `64.25%` Macro-F1 vs `47.52%` baseline, TF MNIST `97.51%`) | [Live Demo](https://codveda-technologies-data-science-intern-bk3vgecogbuyxwkaqbmam.streamlit.app/) · [Code](https://github.com/Eslammohammedd/Codveda-Technologies-Data-Science-Intern) |
 
 ## Selected Certifications & Training
 
